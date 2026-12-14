@@ -158,6 +158,11 @@ A multi-tenant school management project focused on practical institutional admi
 
 ## achievements_and_experience
 
+### 🎓 Certifications and professional development
+
+- **[Introduction to Critical Infrastructure Protection (ICIP) — OPSWAT Academy (2026)](https://learn.opswatacademy.com/certificate/x0BD9Zj01w):** completed the program on December 14, 2026, covering foundational critical infrastructure protection, security standards and the importance of safeguarding essential systems. Earned **0.50 CPE credits**. Certificate expires December 14, 2027.
+- **Advanced Cybersecurity Hands-On Training — UICT (2026):** completed practical cybersecurity training at the Uganda Institute of Information and Communications Technology.
+
 - **Advanced Cybersecurity Hands-On Training — UICT (2026):** completed practical cybersecurity training at the Uganda Institute of Information and Communications Technology.
 - **Technical experience — Simba Fiber:** hands-on work involving internet installation, software installation, connectivity troubleshooting and customer support.
 - **CodeOn development contributions:** the CodeOn project documentation records 50 resolved issues worked on by my GitHub account.
