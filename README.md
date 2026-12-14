@@ -60,6 +60,7 @@ These are languages and technologies I have used, explored, or worked with acros
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c,php,rust,bash" alt="Python, JavaScript, TypeScript, Java, C++, C, PHP, Rust and Bash" />
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
 ### Web, data and backend
