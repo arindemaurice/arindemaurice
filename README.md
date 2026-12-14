@@ -88,44 +88,71 @@ These are languages and technologies I have used, explored, or worked with acros
 
 ## featured_projects
 
-### 🌐 [RIS — Reliable Internet Solutions](https://github.com/arindemaurice/ris)
+A selection of substantial public repositories and technical work, followed by projects aimed at practical needs in Uganda and the wider region.
 
-A multi-tenant SaaS platform concept for internet service providers, bringing customer management, billing workflows and network operations into one workspace.
+### 🚀 Strong repositories
 
-- ISP workspaces, customer and service administration.
-- Router and network-management integrations.
-- Billing, payment-settlement and operational workflows.
-- Python backend, web interface and database support.
+#### 🤖 [RAINA — Offline Desktop & Mobile AI Companion](https://github.com/arindemaurice/RAINA)
 
-<sub>Public release: v1.0.0 early access. Production ISP operations still require further integration and validation.</sub>
+A local-first AI companion and system agent designed for desktop and mobile platforms.
 
-### 🤖 [RAINA — Offline AI Companion](https://github.com/arindemaurice/RAINA)
+- Rust-based core with local GGUF models powered by llama.cpp.
+- Offline operation without cloud AI APIs or telemetry.
+- Voice interaction, multi-user profiles and isolated memories.
+- Cross-platform releases for Windows, macOS, Linux and Android.
 
-A local-first desktop and mobile AI companion designed to operate without cloud AI APIs.
+[Explore RAINA v1.0.0](https://github.com/arindemaurice/RAINA/releases/tag/v1.0.0)
 
-- Local AI engine using GGUF models and llama.cpp.
-- Voice interaction and desktop companion experience.
-- Independent user profiles and private local memories.
-- Cross-platform direction covering Windows, macOS, Linux and mobile.
+#### 📱 [Virtual Phone](https://github.com/arindemaurice/virtial-phone)
 
-<sub>Project release: v1.0.0.</sub>
+A QEMU-based virtualisation research project exploring an iOS guest environment on Linux x86_64 and macOS hosts.
 
-### 🧩 [CodeOn](https://github.com/arindemaurice/codeon)
+- Virtual machine and device-model work.
+- AArch64 and Apple virtual-platform research.
+- Graphics, touchscreen and guest-device integration.
 
-Full-stack website and CMS work for CodeOn Ventures Ltd.
+#### 🧩 [CodeOn](https://github.com/arindemaurice/codeon)
+
+Full-stack website and platform development for CodeOn Ventures Ltd.
 
 - React, Vite and TypeScript frontend.
 - Python FastAPI backend.
 - PostgreSQL and SQLite data support.
-- Website content management, API and assistant functionality.
+- Website content management and API functionality.
 
-### 🏫 Caldera — School Management Platform
+#### 🌌 [Solar System](https://github.com/arindemaurice/solar-system)
 
-A multi-tenant school management SaaS project focused on institutional administration, role-based access and school workflows.
+An interactive astronomy and computer science portfolio project.
 
-### 🧪 [More repositories](https://github.com/arindemaurice?tab=repositories)
+- Interactive Solar System research pages.
+- NASA imagery and astronomy data integrations.
+- Night-sky dashboard and scientific visualisations.
+- Browser-based research notebook and motion lab.
 
-Networking experiments, Linux and security practice, AI development, web applications and other technical explorations.
+### 🇺🇬 Local and practical projects
+
+#### 🌐 [RIS — Reliable Internet Solutions](https://github.com/arindemaurice/ris)
+
+An ISP management and connectivity platform concept focused on practical internet-service operations.
+
+- Customer and service administration.
+- Billing and payment workflows.
+- Network and router-management integrations.
+- Operational tools for internet service providers.
+
+#### 🏫 Caldera — School Management Platform
+
+A multi-tenant school management project focused on practical institutional administration.
+
+- School-specific management environments.
+- Role-based access for administrative teams.
+- Academic, finance and operational workflows.
+- Designed with educational institutions in mind.
+
+### 🔬 Other technical work
+
+- [reconftwrepo](https://github.com/arindemaurice/reconftwrepo) — a security reconnaissance tool repository/fork used for cybersecurity exploration. Credit remains with the upstream project and its maintainers.
+- [All public repositories](https://github.com/arindemaurice?tab=repositories) — browse additional experiments and development work.
 
 ---
 
