@@ -188,7 +188,7 @@ A multi-tenant school management project focused on practical institutional admi
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+![Animated GitHub contribution snake](https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
@@ -198,7 +198,7 @@ A multi-tenant school management project focused on practical institutional admi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=arindemaurice&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub profile trophies" />
+![GitHub profile trophies](https://github-profile-trophy.vercel.app/?username=arindemaurice&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6)
 
 </div>
 
