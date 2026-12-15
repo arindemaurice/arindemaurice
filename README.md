@@ -41,12 +41,14 @@ A few projects that represent the areas I enjoy building in. Project status and 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/arindemaurice/ris/main/frontend/assets/ris-logo.png" alt="Reliable Internet Solutions logo" width="100%" />
       <h3>🌐 Reliable Internet Solutions</h3>
       <p>ISP management platform concept focused on customer administration, service operations, billing workflows and network integrations.</p>
       <p><strong>Focus:</strong> ISP operations · Networking · Full-stack development</p>
       <a href="https://github.com/arindemaurice/ris"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View RIS" /></a>
     </td>
     <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/arindemaurice/RAINA/main/docs/images/raina_hero_banner.jpg" alt="RAINA desktop AI companion" width="100%" />
       <h3>🤖 RAINA</h3>
       <p>Local-first AI companion project exploring offline operation, voice interaction, isolated user profiles and desktop/mobile support.</p>
       <p><strong>Focus:</strong> Rust · Local AI · Systems development</p>
@@ -55,16 +57,18 @@ A few projects that represent the areas I enjoy building in. Project status and 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/K-Mirembe-Mercy/codeon/main/frontend/public/images/logo-transparent.png" alt="CodeOn logo" width="100%" />
       <h3>💻 CodeOn</h3>
       <p>Website and platform development contributions for CodeOn Ventures, including frontend, backend and API-related work.</p>
       <p><strong>Focus:</strong> React · TypeScript · FastAPI · PostgreSQL</p>
-      <a href="https://github.com/arindemaurice/codeon"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View CodeOn" /></a>
+      <a href="https://github.com/K-Mirembe-Mercy/codeon"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View CodeOn" /></a>
     </td>
     <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/arindemaurice/school_mgnt/main/caldera_ext/assets/caldera_logo.png" alt="Caldera school management platform logo" width="100%" />
       <h3>🏫 Caldera</h3>
       <p>School management platform concept designed around institution-specific administration, role-based access and academic and operational workflows.</p>
       <p><strong>Focus:</strong> SaaS · Education technology · Backend systems</p>
-      <a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/VIEW_REPOSITORIES-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories" /></a>
+      <a href="https://github.com/arindemaurice/school_mgnt"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View Caldera" /></a>
     </td>
   </tr>
 </table>
