@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:020617,45:082f49,100:0891b2&text=ARINDE%20MAURICE&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=CYBERSECURITY%20%7C%20SOFTWARE%20%7C%20NETWORKING&descSize=14&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="./assets/maurice-cyber-banner.gif" alt="Arinde Maurice | Cybersecurity, Software Development and Networking" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=720&lines=%3E+Cybersecurity+Enthusiast;%3E+Software+Developer;%3E+Network+Infrastructure+Technician;%3E+Linux+%26+Open+Source+Explorer;%3E+Building+Practical+Digital+Solutions" alt="Typing animation" />
 
