@@ -1,243 +1,154 @@
 <div align="center">
 
-<img width="100%" src="./assets/maurice-cyber-banner.gif" alt="Arinde Maurice | Cybersecurity, Software Development and Networking" />
+<img width="100%" src="./assets/maurice-cyber-banner.gif" alt="Arinde Maurice | Software Development, Cybersecurity and Networking" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=720&lines=%3E+Cybersecurity+Enthusiast;%3E+Software+Developer;%3E+Network+Infrastructure+Technician;%3E+Linux+%26+Open+Source+Explorer;%3E+Building+Practical+Digital+Solutions" alt="Typing animation" />
+<h1>ARINDE MAURICE</h1>
+<h3>Software Developer · Cybersecurity Enthusiast · Network Infrastructure Technician</h3>
 
 <p>
+  <a href="https://www.linkedin.com/in/arinde-maurice-bb1322413/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=arindemaurice&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/arindemaurice?style=for-the-badge&color=0891b2&label=FOLLOWERS" alt="Followers" />
 </p>
 
-<a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/GitHub-arindemaurice-111827?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/arinde-maurice-bb1322413/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+**Building practical software. Connecting systems. Learning to secure what matters.**
+
+*Kampala, Uganda 🇺🇬*
 
 </div>
 
 ---
 
-## whoami
+## About me
 
-~~~bash
-┌──(maurice㉿github)-[~]
-└─$ whoami
+I'm **Arinde Maurice**, a Computer Science student at Victoria University Kampala with hands-on experience in internet installation, software installation and connectivity troubleshooting.
 
-Arinde Maurice
+I enjoy working across software, infrastructure and security: understanding how systems fit together, building useful applications, and exploring ways to make digital environments more reliable.
 
-┌──(maurice㉿github)-[~]
-└─$ cat profile.txt
+- **Software:** web applications, backend development and practical programming.
+- **Networking:** fibre connectivity, network configuration and troubleshooting.
+- **Cybersecurity:** security fundamentals, ethical testing and network defence.
+- **Systems:** Linux, open-source tools and local-first AI experimentation.
 
-Computer Science Student
-Cybersecurity Enthusiast
-Software Developer
-Network Infrastructure Technician
-
-Location: Kampala, Uganda 🇺🇬
-Interests: Security, software, networks, Linux and AI
-Mindset: Learn by building. Improve by experimenting.
-~~~
-
-I'm **Arinde Maurice**, a Computer Science student at Victoria University Kampala and a technology professional with hands-on experience in internet and software installation.
-
-I enjoy understanding how systems work, building useful software, connecting infrastructure, and learning how to protect digital environments. My interests sit at the intersection of **cybersecurity, software engineering, networking, Linux, and artificial intelligence**.
-
-- 🔐 Cybersecurity, ethical security testing and network defence.
-- 💻 Application development, backend systems and web technologies.
-- 🌐 Fibre connectivity, network configuration and infrastructure.
-- 🐧 Linux environments, command-line tools and open-source software.
-- 🤖 Local AI, automation and desktop/mobile assistant development.
-- 🧪 Practical labs, troubleshooting and learning through real projects.
-
-**Current focus:** turning technical knowledge into reliable, secure and useful solutions.
+**Currently focused on:** developing useful projects, strengthening my engineering skills and learning through practical work.
 
 ---
 
-## languages_and_technologies
+## Featured work
 
-These are languages and technologies I have used, explored, or worked with across coursework, personal projects, experiments and development environments. The list is not a claim that I have equal proficiency in all of them.
+A few projects that represent the areas I enjoy building in. Project status and capabilities are described in their repositories.
 
-### Programming and scripting languages
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/arindemaurice/ris/main/frontend/assets/ris-logo.png" alt="Reliable Internet Solutions logo" width="100%" />
+      <h3>🌐 Reliable Internet Solutions</h3>
+      <p>ISP management platform concept focused on customer administration, service operations, billing workflows and network integrations.</p>
+      <p><strong>Focus:</strong> ISP operations · Networking · Full-stack development</p>
+      <a href="https://github.com/arindemaurice/ris"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View RIS" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/arindemaurice/RAINA/main/docs/images/raina_hero_banner.jpg" alt="RAINA desktop AI companion" width="100%" />
+      <h3>🤖 RAINA</h3>
+      <p>Local-first AI companion project exploring offline operation, voice interaction, isolated user profiles and desktop/mobile support.</p>
+      <p><strong>Focus:</strong> Rust · Local AI · Systems development</p>
+      <a href="https://github.com/arindemaurice/RAINA"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View RAINA" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/K-Mirembe-Mercy/codeon/main/frontend/public/images/logo-transparent.png" alt="CodeOn logo" width="100%" />
+      <h3>💻 CodeOn</h3>
+      <p>Website and platform development contributions for CodeOn Ventures, including frontend, backend and API-related work.</p>
+      <p><strong>Focus:</strong> React · TypeScript · FastAPI · PostgreSQL</p>
+      <a href="https://github.com/K-Mirembe-Mercy/codeon"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View CodeOn" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/arindemaurice/school_mgnt/main/caldera_ext/assets/caldera_logo.png" alt="Caldera school management platform logo" width="100%" />
+      <h3>🏫 Caldera</h3>
+      <p>School management platform concept designed around institution-specific administration, role-based access and academic and operational workflows.</p>
+      <p><strong>Focus:</strong> SaaS · Education technology · Backend systems</p>
+      <a href="https://github.com/arindemaurice/school_mgnt"><img src="https://img.shields.io/badge/VIEW_PROJECT-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="View Caldera" /></a>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c,php,rust,bash" alt="Python, JavaScript, TypeScript, Java, C++, C, PHP, Rust and Bash" />
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+### More experiments
 
-### Web, data and backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,django,fastapi,nodejs,postgres,sqlite" alt="HTML, CSS, React, Vite, Django, FastAPI, Node.js, PostgreSQL and SQLite" />
-</p>
-
-### Systems, infrastructure and tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,git,github,vscode,windows,cloudflare" alt="Linux, Ubuntu, Kali Linux, Docker, Git, GitHub, VS Code, Windows and Cloudflare" />
-</p>
-
-### Networking and security
-
-<p>
-  <img src="https://img.shields.io/badge/Cisco_Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Network_Security-071D49?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-  <img src="https://img.shields.io/badge/RouterOS-1B365D?style=for-the-badge&logo=mikrotik&logoColor=white" />
-  <img src="https://img.shields.io/badge/FreeRADIUS-263238?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
----
-
-## featured_projects
-
-A selection of substantial public repositories and technical work, followed by projects aimed at practical needs in Uganda and the wider region.
-
-### 🚀 Strong repositories
-
-#### 🤖 [RAINA — Offline Desktop & Mobile AI Companion](https://github.com/arindemaurice/RAINA)
-
-A local-first AI companion and system agent designed for desktop and mobile platforms.
-
-- Rust-based core with local GGUF models powered by llama.cpp.
-- Offline operation without cloud AI APIs or telemetry.
-- Voice interaction, multi-user profiles and isolated memories.
-- Cross-platform releases for Windows, macOS, Linux and Android.
-
-[Explore RAINA v1.0.0](https://github.com/arindemaurice/RAINA/releases/tag/v1.0.0)
-
-#### 📱 [Virtual Phone](https://github.com/arindemaurice/virtial-phone)
-
-A QEMU-based virtualisation research project exploring an iOS guest environment on Linux x86_64 and macOS hosts.
-
-- Virtual machine and device-model work.
-- AArch64 and Apple virtual-platform research.
-- Graphics, touchscreen and guest-device integration.
-
-#### 🧩 [CodeOn](https://github.com/arindemaurice/codeon)
-
-Full-stack website and platform development for CodeOn Ventures Ltd.
-
-- React, Vite and TypeScript frontend.
-- Python FastAPI backend.
-- PostgreSQL and SQLite data support.
-- Website content management and API functionality.
-
-#### 🌌 [Solar System](https://github.com/arindemaurice/solar-system)
-
-An interactive astronomy and computer science portfolio project.
-
-- Interactive Solar System research pages.
-- NASA imagery and astronomy data integrations.
-- Night-sky dashboard and scientific visualisations.
-- Browser-based research notebook and motion lab.
-
-### 🇺🇬 Local and practical projects
-
-#### 🌐 [RIS — Reliable Internet Solutions](https://github.com/arindemaurice/ris)
-
-An ISP management and connectivity platform concept focused on practical internet-service operations.
-
-- Customer and service administration.
-- Billing and payment workflows.
-- Network and router-management integrations.
-- Operational tools for internet service providers.
-
-#### 🏫 Caldera — School Management Platform
-
-A multi-tenant school management project focused on practical institutional administration.
-
-- School-specific management environments.
-- Role-based access for administrative teams.
-- Academic, finance and operational workflows.
-- Designed with educational institutions in mind.
-
-### 🔬 Other technical work
-
-- [reconftwrepo](https://github.com/arindemaurice/reconftwrepo) — a security reconnaissance tool repository/fork used for cybersecurity exploration. Credit remains with the upstream project and its maintainers.
-- [All public repositories](https://github.com/arindemaurice?tab=repositories) — browse additional experiments and development work.
+- [Virtual Phone](https://github.com/arindemaurice/virtial-phone) — virtualisation research exploring an iOS guest environment on Linux and macOS hosts.
+- [Solar System](https://github.com/arindemaurice/solar-system) — interactive astronomy and computer science project.
+- [ReconFTW repository](https://github.com/arindemaurice/reconftwrepo) — security reconnaissance exploration; credit remains with the upstream project and maintainers.
+- [Browse all public repositories](https://github.com/arindemaurice?tab=repositories).
 
 ---
 
-## achievements_and_experience
+## Technical toolkit
 
-### 🎓 Certifications and professional development
+<p><strong>Programming</strong></p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,php,rust,bash" alt="Python, JavaScript, TypeScript, Java, C, C++, PHP, Rust and Bash" />
 
-- **[Introduction to Critical Infrastructure Protection (ICIP) — OPSWAT Academy (2026)](https://learn.opswatacademy.com/certificate/x0BD9Zj01w):** completed the program on December 14, 2026, covering foundational critical infrastructure protection, security standards and the importance of safeguarding essential systems. Earned **0.50 CPE credits**. Certificate expires December 14, 2027.
-- **Advanced Cybersecurity Hands-On Training — UICT (2026):** completed practical cybersecurity training at the Uganda Institute of Information and Communications Technology.
+<p><strong>Web and backend</strong></p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,django,fastapi,nodejs,postgres,sqlite" alt="HTML, CSS, React, Vite, Django, FastAPI, Node.js, PostgreSQL and SQLite" />
 
-- **Advanced Cybersecurity Hands-On Training — UICT (2026):** completed practical cybersecurity training at the Uganda Institute of Information and Communications Technology.
-- **Technical experience — Simba Fiber:** hands-on work involving internet installation, software installation, connectivity troubleshooting and customer support.
-- **CodeOn development contributions:** the CodeOn project documentation records 50 resolved issues worked on by my GitHub account.
-- **RAINA v1.0.0:** published a cross-platform release of my local-first AI companion project.
-- **RIS v1.0.0:** published the first public release of my ISP management platform project.
-- **Computer Science studies:** pursuing a Bachelor of Science in Computer Science at Victoria University Kampala.
-- **Cisco networking studies:** independent learning and practical exploration of networking concepts and tools.
+<p><strong>Systems and developer tools</strong></p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,git,github,vscode,windows,cloudflare" alt="Linux, Ubuntu, Kali Linux, Docker, Git, GitHub, VS Code, Windows and Cloudflare" />
+
+<p><strong>Networking and security</strong></p>
+<img src="https://img.shields.io/badge/Cisco_Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco networking" />
+<img src="https://img.shields.io/badge/Network_Security-071D49?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Network security" />
+<img src="https://img.shields.io/badge/RouterOS-1B365D?style=for-the-badge&logo=mikrotik&logoColor=white" alt="RouterOS" />
+<img src="https://img.shields.io/badge/FreeRADIUS-263238?style=for-the-badge&logo=linux&logoColor=white" alt="FreeRADIUS" />
+
+<sub>These are technologies I've used, studied or explored across projects and practical learning. My experience varies by tool.</sub>
 
 ---
 
-## github_statistics
+## Certifications and experience
+
+- **Introduction to Critical Infrastructure Protection (ICIP) — OPSWAT Academy (2026):** completed December 14, 2026. [Verify certificate](https://learn.opswatacademy.com/certificate/x0BD9Zj01w).
+- **Advanced Cybersecurity Hands-On Training — UICT (2026):** practical cybersecurity training at the Uganda Institute of Information and Communications Technology.
+- **Technical experience — Simba Fiber:** internet and software installation, connectivity troubleshooting and customer support.
+- **CodeOn development contributions:** project documentation records 50 resolved issues worked on by my GitHub account.
+- **Cisco networking:** independent study and practical exploration of networking concepts and tools.
+- **Education:** Bachelor of Science in Computer Science, Victoria University Kampala.
+
+---
+
+## GitHub activity
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=arindemaurice&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arindemaurice&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arindemaurice&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arindemaurice&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Most used languages on GitHub" />
+<br />
 
-<br/>
+<img width="80%" src="https://streak-stats.demolab.com?user=arindemaurice&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub contribution streak" />
 
-<img src="https://streak-stats.demolab.com?user=arindemaurice&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" width="75%" alt="GitHub contribution streak" />
+</div>
+
+### Contribution graph
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" />
 
 </div>
 
 ---
 
-## contribution_activity
+## Let's connect
+
+I'm interested in collaborating on practical software, networking and cybersecurity projects, and connecting with people who enjoy building useful technology.
 
 <div align="center">
 
-![Animated GitHub contribution snake](https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake-dark.svg)
+<a href="https://www.linkedin.com/in/arinde-maurice-bb1322413/"><img src="https://img.shields.io/badge/LinkedIn-Arinde_Maurice-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/GitHub-arindemaurice-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
-</div>
+<br /><br />
 
----
-
-## github_trophies
-
-<div align="center">
-
-![GitHub profile trophies](https://github-profile-trophy.vercel.app/?username=arindemaurice&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6)
-
-</div>
-
----
-
-## connect
-
-<div align="center">
-
-<a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/arinde-maurice-bb1322413/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-<br/><br/>
-
-**Open to collaboration, mentorship, internships and opportunities in cybersecurity, software development and networking.**
-
-</div>
-
----
-
-<div align="center">
-
-~~~text
-[ SYSTEM MESSAGE ]
-
-Learn continuously.
-Build intelligently.
-Secure what matters.
-Keep innovating.
-
-> END OF TRANSMISSION_
-~~~
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:082f49,100:020617&height=120&section=footer" />
+**Learn continuously · Build intelligently · Secure what matters**
 
 <sub>Designed and maintained by Arinde Maurice 🇺🇬</sub>
 
