@@ -8,7 +8,9 @@
 
 Kampala, Uganda 🇺🇬
 
-[LinkedIn](https://www.linkedin.com/in/arinde-maurice-bb1322413/) · [GitHub](https://github.com/arindemaurice)
+<a href="https://www.linkedin.com/in/arinde-maurice-bb1322413/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/GitHub-Follow-7AA2F7?style=for-the-badge&logo=github&logoColor=0D1117" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=arindemaurice&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views" />
 
 *I build practical software, connect systems, and explore how to make technology more useful, reliable and secure.*
 
@@ -53,14 +55,44 @@ A selection of projects that represents the systems and products I'm working on.
 - **UICT:** Advanced Cybersecurity Hands-On Training.
 - **Education:** Bachelor of Science in Computer Science, Victoria University Kampala.
 
-## GitHub
+---
+
+## GitHub activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arindemaurice&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arindemaurice&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=arindemaurice&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7DCFFF" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arindemaurice&layout=compact&langs_count=7&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7DCFFF" alt="Most used languages" />
+</a>
+
+<br />
+
+<a href="https://git.io/streak-stats">
+  <img width="70%" src="https://streak-stats.demolab.com?user=arindemaurice&theme=transparent&hide_border=true&background=0D1117&ring=7AA2F7&fire=FF9E64&currStreakLabel=7DCFFF&sideLabels=C0CAF5&dates=565F89&currStreakNum=C0CAF5&sideNums=C0CAF5" alt="GitHub contribution streak" />
+</a>
+
+<br />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=arindemaurice&bg_color=0D1117&color=C0CAF5&line=7AA2F7&point=FF9E64&area=true&area_color=24283B&hide_border=true" alt="GitHub activity graph" />
 
 </div>
+
+### Contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/arindemaurice/arindemaurice/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
+</picture>
+
+</div>
+
+---
 
 ## Connect
 
@@ -68,8 +100,8 @@ Interested in collaborating on practical software, networking and cybersecurity 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arinde-maurice-bb1322413/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arindemaurice)
+<a href="https://www.linkedin.com/in/arinde-maurice-bb1322413/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/arindemaurice"><img src="https://img.shields.io/badge/GitHub-Follow-7AA2F7?style=for-the-badge&logo=github&logoColor=0D1117" alt="GitHub profile" /></a>
 
 **Build with purpose · Keep learning · Secure what matters**
 
