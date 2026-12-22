@@ -26,11 +26,12 @@ Currently focused on building full-stack applications, improving my engineering 
 
 ## Selected projects
 
-A small selection of projects that best represents what I'm building.
+A selection of projects that represents the systems and products I'm working on.
 
 | Project | What it does | Technologies |
 |---|---|---|
-| **[Hospitality Management Platform](https://github.com/arindemaurice/hotel-restaurant-management-system)** | A unified hotel and restaurant platform bringing together reservations, guest accounts and folios, restaurant POS, kitchen display workflows, inventory and day closing. It brings together capabilities explored in my standalone hotel and restaurant systems. | TypeScript · Node.js · Express · PostgreSQL |
+| **Tuula** *(Private repository)* | A property-rental ecosystem being developed for Uganda. It is designed to connect tenants, landlords, property managers and agents through property listings, applications, tenancy management, rent records, payment tracking, arrears, maintenance and reporting of suspicious or nonexistent properties. | Python · Django · Separate frontend · PostgreSQL |
+| **[Hospitality Management Platform](https://github.com/arindemaurice/hotel-restaurant-management-system)** | A unified hotel and restaurant platform bringing together reservations, guest accounts and folios, restaurant POS, kitchen display workflows, inventory and day closing. It brings together capabilities explored in standalone hotel and restaurant systems. | TypeScript · Node.js · Express · PostgreSQL |
 | **[RAINA](https://github.com/arindemaurice/RAINA)** | A local-first AI companion project exploring offline AI, voice interaction and desktop/mobile support. | Rust · Local AI · Systems |
 | **[Reliable Internet Solutions](https://github.com/arindemaurice/ris)** | An ISP operations and management project focused on customer administration, billing workflows and network services. | Web development · Networking |
 | **[CodeOn](https://github.com/K-Mirembe-Mercy/codeon)** | Development contributions to a web platform, including frontend, backend and security-focused improvements. | React · TypeScript · FastAPI · PostgreSQL |
