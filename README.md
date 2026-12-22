@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/maurice-cyber-banner.gif" alt="Arinde Maurice — Software, systems and cybersecurity" />
+<img width="100%" src="./assets/a_futuristic_neon_glassmorphism_developer_portfo.png" alt="Arinde Maurice — futuristic glassmorphism developer portfolio" />
 
 <br/>
 
