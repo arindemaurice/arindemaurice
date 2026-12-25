@@ -2,6 +2,8 @@
 
 <img width="100%" src="./assets/a_futuristic_neon_glassmorphism_developer_portfo.png" alt="Arinde Maurice — futuristic glassmorphism developer portfolio" />
 
+<img width="100%" src="./assets/maurice-cyber-banner.gif" alt="Arinde Maurice — animated cyber banner" />
+
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=900&color=7DCFFF&center=true&vCenter=true&width=760&lines=BUILDING+SOFTWARE+THAT+SOLVES+REAL+PROBLEMS;ENGINEERING+SYSTEMS.+CONNECTING+IDEAS.;CURIOUS+BY+DESIGN.+SECURE+BY+DEFAULT." alt="Animated introduction"/>
