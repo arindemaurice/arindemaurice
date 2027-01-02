@@ -205,3 +205,11 @@ Open to meaningful collaborations, practical software projects and conversations
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:7C3AED&height=100&section=footer" alt=""/>
+
+## ◈ MY 2026 LINKEDIN WRAPPED
+
+<div align="center">
+
+<img width="100%" src="./assets/linkedin-wrapped-arinde-maurice.gif" alt="Arinde Maurice — 2026 LinkedIn Wrapped" />
+
+</div>
